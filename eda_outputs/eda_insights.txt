@@ -1,0 +1,5 @@
+Funds analyzed: 40
+Average overall CAGR: 16.74%; median: 16.61%.
+Highest overall CAGR: fund 120505 at 32.83%; lowest: fund 102886 at 1.17%.
+Highest annualized volatility: fund 101207 at 25.80%; deepest max drawdown: fund 119599 at -52.57%.
+Correlation between annualized volatility and overall CAGR: 0.328.
